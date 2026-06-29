@@ -52,3 +52,4 @@ When `LPAD/RPAD = "trackpad"` is set, makima additionally exposes the trackpads 
 | On-screen keyboard | ⚠️ Better via Steam |
 
 → [[Open Challenges]] for details on the hard unsolved problems.
+→ [[Contributions]] for a full list of projects and upstream PRs.
