@@ -31,7 +31,7 @@ The goal: fast and intuitive control of the device — without needing an extern
                │                                        └─► libinput / gesture tools
                │
                ├─ /tmp/makima-state.json  ──► deckery-hud (live button map)
-               └─ /tmp/makima-control.sock   (IPC: pause, resume, …)
+               └─ $XDG_RUNTIME_DIR/makima-control.sock  (IPC: pause, resume, …)
 ```
 
 makima-deckery writes a fully-resolved state snapshot on every input event. deckery-hud watches this file and renders the overlay — no logic duplication between the two.

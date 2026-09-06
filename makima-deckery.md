@@ -15,7 +15,7 @@ The input remapper at the core of Deckery. Reads raw evdev events directly from 
 
 ## IPC
 
-makima listens on a Unix socket at `/tmp/makima-control.sock`. Commands (newline-terminated):
+makima listens on a Unix socket at `$XDG_RUNTIME_DIR/makima-control.sock`. Commands (newline-terminated):
 
 | Command | Effect |
 |---|---|

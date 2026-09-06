@@ -10,7 +10,7 @@ The `hid-steam` kernel driver keeps a built-in mouse/scroll fallback (Lizard Mod
 
 ## Trackpad gesture tool
 
-The virtual MT devices expose both trackpads to gesture tools (syngesture, fusuma, libinput-gestures). The missing piece is a minimal fork that outputs discrete gesture events to `/tmp/makima-control.sock` and sends haptic pulses via FF_HAPTIC. A tested, documented setup for this is still in progress.
+The virtual MT devices expose both trackpads to gesture tools (syngesture, fusuma, libinput-gestures). The missing piece is a minimal fork that outputs discrete gesture events to `$XDG_RUNTIME_DIR/makima-control.sock` and sends haptic pulses via FF_HAPTIC. A tested, documented setup for this is still in progress.
 
 → [deckery#3](https://github.com/Plasma-Deckery/deckery/issues/3)
 
